@@ -1,5 +1,5 @@
 {
- "brief_date": "2026-11-28",
+ "brief_date": "2026-11-29",
  "fired": {},
  "fng_zone": "fear",
  "labels": {
@@ -7,7 +7,7 @@
   "binancecoin": "WATCH",
   "bitcoin": "WATCH",
   "cardano": "WATCH",
-  "chainlink": "WATCH",
+  "chainlink": "HOLD",
   "dogecoin": "WATCH",
   "ethereum": "WATCH",
   "ripple": "WATCH",
