@@ -1,20 +1,20 @@
 {
- "brief_date": "2026-11-30",
+ "brief_date": "2026-12-01",
  "fired": {},
- "fng_zone": "mid",
+ "fng_zone": "fear",
  "labels": {
   "avalanche-2": "WATCH",
-  "binancecoin": "WATCH",
-  "bitcoin": "WATCH",
-  "cardano": "WATCH",
+  "binancecoin": "HOLD",
+  "bitcoin": "HOLD",
+  "cardano": "HOLD",
   "chainlink": "HOLD",
-  "dogecoin": "WATCH",
-  "ethereum": "WATCH",
-  "ripple": "WATCH",
-  "solana": "WATCH",
-  "tron": "HOLD"
+  "dogecoin": "HOLD",
+  "ethereum": "HOLD",
+  "ripple": "HOLD",
+  "solana": "HOLD",
+  "tron": "WATCH"
  },
- "last_run_date": "2026-11-30",
+ "last_run_date": "2026-12-01",
  "moves": {
   "avalanche-2": 1795204782.586689,
   "binancecoin": 1795204782.586689,
