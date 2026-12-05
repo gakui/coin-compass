@@ -1,5 +1,5 @@
 {
- "brief_date": "2026-12-04",
+ "brief_date": "2026-12-05",
  "fired": {},
  "fng_zone": "fear",
  "labels": {
@@ -14,7 +14,7 @@
   "solana": "WATCH",
   "tron": "WATCH"
  },
- "last_run_date": "2026-12-04",
+ "last_run_date": "2026-12-05",
  "moves": {
   "avalanche-2": 1796428199.744809,
   "binancecoin": 1796428199.744809,
@@ -24,6 +24,7 @@
   "dogecoin": 1796428199.744809,
   "ethereum": 1796428199.744809,
   "ripple": 1796403238.928951,
-  "solana": 1796428199.744809
+  "solana": 1796428199.744809,
+  "tron": 1796455755.511845
  }
 }
