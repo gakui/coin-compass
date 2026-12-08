@@ -1,5 +1,5 @@
 {
- "brief_date": "2026-12-07",
+ "brief_date": "2026-12-08",
  "fired": {},
  "fng_zone": "fear",
  "labels": {
@@ -14,7 +14,7 @@
   "solana": "WATCH",
   "tron": "WATCH"
  },
- "last_run_date": "2026-12-07",
+ "last_run_date": "2026-12-08",
  "moves": {
   "avalanche-2": 1796576372.044841,
   "binancecoin": 1796576372.044841,
