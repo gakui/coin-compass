@@ -3,7 +3,7 @@
  "fired": {},
  "fng_zone": "fear",
  "labels": {
-  "avalanche-2": "WATCH",
+  "avalanche-2": "HOLD",
   "binancecoin": "WATCH",
   "bitcoin": "WATCH",
   "cardano": "WATCH",
@@ -14,7 +14,7 @@
   "solana": "WATCH",
   "tron": "HOLD"
  },
- "last_run_date": "2026-12-16",
+ "last_run_date": "2026-12-17",
  "moves": {
   "avalanche-2": 1796576372.044841,
   "binancecoin": 1796576372.044841,
