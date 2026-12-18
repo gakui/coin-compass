@@ -9,12 +9,12 @@
   "cardano": "HOLD",
   "chainlink": "HOLD",
   "dogecoin": "WATCH",
-  "ethereum": "HOLD",
-  "ripple": "HOLD",
+  "ethereum": "WATCH",
+  "ripple": "WATCH",
   "solana": "WATCH",
   "tron": "HOLD"
  },
- "last_run_date": "2026-12-17",
+ "last_run_date": "2026-12-18",
  "moves": {
   "avalanche-2": 1797524846.899218,
   "binancecoin": 1796576372.044841,
