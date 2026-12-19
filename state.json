@@ -10,21 +10,21 @@
   "chainlink": "HOLD",
   "dogecoin": "HOLD",
   "ethereum": "HOLD",
-  "ripple": "WATCH",
-  "solana": "WATCH",
+  "ripple": "HOLD",
+  "solana": "HOLD",
   "tron": "HOLD"
  },
- "last_run_date": "2026-12-18",
+ "last_run_date": "2026-12-19",
  "moves": {
   "avalanche-2": 1797524846.899218,
   "binancecoin": 1796576372.044841,
   "bitcoin": 1796576372.044841,
   "cardano": 1797524846.899218,
   "chainlink": 1797500259.066451,
-  "dogecoin": 1797524846.899218,
-  "ethereum": 1797524846.899218,
+  "dogecoin": 1797656180.188587,
+  "ethereum": 1797656180.188587,
   "ripple": 1797541650.997203,
-  "solana": 1797524846.899218,
+  "solana": 1797656180.188587,
   "tron": 1796455755.511845
  }
 }
