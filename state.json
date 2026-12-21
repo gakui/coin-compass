@@ -1,5 +1,5 @@
 {
- "brief_date": "2026-12-20",
+ "brief_date": "2026-12-21",
  "fired": {},
  "fng_zone": "fear",
  "labels": {
@@ -11,7 +11,7 @@
   "dogecoin": "HOLD",
   "ethereum": "HOLD",
   "ripple": "WATCH",
-  "solana": "HOLD",
+  "solana": "WATCH",
   "tron": "HOLD"
  },
  "last_run_date": "2026-12-21",
