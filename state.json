@@ -1,7 +1,7 @@
 {
  "brief_date": "2026-12-26",
  "fired": {},
- "fng_zone": "fear",
+ "fng_zone": "mid",
  "labels": {
   "avalanche-2": "HOLD",
   "binancecoin": "HOLD",
@@ -14,7 +14,7 @@
   "solana": "HOLD",
   "tron": "HOLD"
  },
- "last_run_date": "2026-12-26",
+ "last_run_date": "2026-12-27",
  "moves": {
   "avalanche-2": 1798129345.57718,
   "binancecoin": 1796576372.044841,
