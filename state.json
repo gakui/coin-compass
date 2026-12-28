@@ -6,11 +6,11 @@
   "avalanche-2": "WATCH",
   "binancecoin": "HOLD",
   "bitcoin": "HOLD",
-  "cardano": "HOLD",
+  "cardano": "WATCH",
   "chainlink": "HOLD",
   "dogecoin": "HOLD",
   "ethereum": "HOLD",
-  "ripple": "HOLD",
+  "ripple": "WATCH",
   "solana": "HOLD",
   "tron": "HOLD"
  },
