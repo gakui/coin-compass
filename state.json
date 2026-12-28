@@ -1,12 +1,12 @@
 {
- "brief_date": "2026-12-27",
+ "brief_date": "2026-12-28",
  "fired": {},
- "fng_zone": "mid",
+ "fng_zone": "fear",
  "labels": {
-  "avalanche-2": "HOLD",
+  "avalanche-2": "WATCH",
   "binancecoin": "HOLD",
   "bitcoin": "HOLD",
-  "cardano": "WATCH",
+  "cardano": "HOLD",
   "chainlink": "HOLD",
   "dogecoin": "HOLD",
   "ethereum": "HOLD",
@@ -14,7 +14,7 @@
   "solana": "HOLD",
   "tron": "HOLD"
  },
- "last_run_date": "2026-12-27",
+ "last_run_date": "2026-12-28",
  "moves": {
   "avalanche-2": 1798129345.57718,
   "binancecoin": 1796576372.044841,
