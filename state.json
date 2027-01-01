@@ -3,13 +3,13 @@
  "fired": {},
  "fng_zone": "mid",
  "labels": {
-  "avalanche-2": "HOLD",
+  "avalanche-2": "WATCH",
   "binancecoin": "HOLD",
   "bitcoin": "HOLD",
   "cardano": "HOLD",
   "chainlink": "HOLD",
-  "dogecoin": "HOLD",
-  "ethereum": "WATCH",
+  "dogecoin": "WATCH",
+  "ethereum": "HOLD",
   "ripple": "WATCH",
   "solana": "HOLD",
   "tron": "HOLD"
