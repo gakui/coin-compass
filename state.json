@@ -1,10 +1,10 @@
 {
- "brief_date": "2027-01-01",
+ "brief_date": "2027-01-02",
  "fired": {},
  "fng_zone": "fear",
  "labels": {
   "avalanche-2": "WATCH",
-  "binancecoin": "WATCH",
+  "binancecoin": "HOLD",
   "bitcoin": "HOLD",
   "cardano": "WATCH",
   "chainlink": "WATCH",
@@ -19,7 +19,7 @@
   "avalanche-2": 1798129345.57718,
   "binancecoin": 1796576372.044841,
   "bitcoin": 1796576372.044841,
-  "cardano": 1797676729.271337,
+  "cardano": 1798888732.255046,
   "chainlink": 1797500259.066451,
   "dogecoin": 1797656180.188587,
   "ethereum": 1797656180.188587,
